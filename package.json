@@ -1,0 +1,31 @@
+{
+  "name": "testing",
+  "version": "1.0.0",
+   "browserslist": "> 0.5%, last 2 versions, not dead",
+  "description": "",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "npx parcel src/index.html",
+    "build": "parcel build src/index.html --public-url /testing/",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Kolya4954/testing.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Kolya4954/testing/issues"
+  },
+  "homepage": "https://github.com/Kolya4954/testing#readme",
+  "dependencies": {
+    "parse-js": "^0.8.0"
+  },
+  "devDependencies": {
+    "parcel": "^2.16.4"
+  }
+}
